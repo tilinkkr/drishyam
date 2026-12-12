@@ -29,13 +29,14 @@ python -m bench.loader
 python -m bench.run_benchmark
 
 # 5. Start the web app
-python -m http.server 8080 -d ui/
+python -m http.server 8080
 ```
 
 Then open these in your browser:
 
-- **http://localhost:8080/** shows the main review screen, where you compare two takes side by side
-- **http://localhost:8080/judge.html** shows quick demo examples and the results
+- **http://localhost:8080/** is a short intro page that explains Drishyam
+- **http://localhost:8080/ui/** is the review screen, where you compare two takes side by side
+- **http://localhost:8080/ui/judge.html** has quick examples and the results
 
 ## Run the tests
 
@@ -51,7 +52,7 @@ docker build -t drishyam .
 docker run -p 8080:8080 drishyam
 ```
 
-Then open http://localhost:8080/.
+Then open http://localhost:8080/ to see the review screen.
 
 ## Project folders
 
