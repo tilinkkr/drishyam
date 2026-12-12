@@ -1,6 +1,6 @@
 {
   "detector_provenance": {
-    "detector": "src.eyeline.vision:inspect_take_pair",
+    "detector": "src.drishyam.vision:inspect_take_pair",
     "run_timestamp": "2026-09-08T04:13:30.343467+00:00",
     "pipeline_stage": "Pillar-1 Classical CV Delta Isolation",
     "media_format": "H.264 MP4 (CRF 18)",

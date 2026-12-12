@@ -1,6 +1,6 @@
 {
   "detector_provenance": {
-    "detector": "src.eyeline.adjudicator:adjudicate_pair_delta",
+    "detector": "src.drishyam.adjudicator:adjudicate_pair_delta",
     "model": "gemini-3.8-flash",
     "run_timestamp": "2026-09-08T10:08:31.428044+00:00",
     "pipeline_stage": "Pillar-1 CV + Pillar-2 Gemini Multimodal Adjudication",

@@ -1,5 +1,5 @@
 """
-bench/scorer.py — Empirical Benchmark Scoring Harness for Eyeline.
+bench/scorer.py — Empirical Benchmark Scoring Harness for Drishyam.
 
 Evaluates continuity detector predictions against ground-truth pairs from bench/truth.json.
 Calculates Recall, Spatial Localisation (IoU), False-Positive Rate on Controls (FPR),
@@ -291,7 +291,7 @@ def score_predictions(
 def format_table(scorecard: BenchmarkScorecard) -> str:
     lines = [
         "=" * 72,
-        "  EYELINE EMPIRICAL CONTINUITY BENCHMARK SCORECARD",
+        "  DRISHYAM EMPIRICAL CONTINUITY BENCHMARK SCORECARD",
         "=" * 72,
     ]
 
@@ -341,7 +341,7 @@ def format_table(scorecard: BenchmarkScorecard) -> str:
 
 def main() -> None:
     parser = argparse.ArgumentParser(
-        description="Eyeline Empirical Benchmark Scoring Harness"
+        description="Drishyam Empirical Benchmark Scoring Harness"
     )
     parser.add_argument(
         "--truth",

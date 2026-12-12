@@ -1,12 +1,12 @@
 {
   "$schema": "https://cloud.google.com/vertex-ai/docs/agent-builder/schema.json",
   "agentBuilder": {
-    "displayName": "Eyeline Continuity Supervisor",
+    "displayName": "Drishyam Continuity Supervisor",
     "description": "Autonomous on-set film continuity verification copilot built with Google ADK and Vertex AI.",
     "reasoningEngine": {
       "runtime": "google-adk-python3.10",
       "model": "projects/{project_id}/locations/{location}/publishers/google/models/gemini-3.8-flash",
-      "entrypoint": "eyeline.agent:build_continuity_agent"
+      "entrypoint": "drishyam.agent:build_continuity_agent"
     },
     "tools": [
       {

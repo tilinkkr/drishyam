@@ -1,12 +1,12 @@
-# Project Instructions: Eyeline On-Set Continuity Copilot
+# Project Instructions: Drishyam On-Set Continuity Copilot
 
-Eyeline is an autonomous on-set continuity copilot for film script supervisors competing in the **Agentic Cinema Hackathon** (IBM Partner Track).
+Drishyam is an autonomous on-set continuity copilot for film script supervisors competing in the **Agentic Cinema Hackathon** (IBM Partner Track).
 
 ---
 
 ## 1. System Architecture & Bounded Paradigm
 
-Eyeline operates under a strict **3-Pillar Ceiling**:
+Drishyam operates under a strict **3-Pillar Ceiling**:
 1. **Pillar 1: Deterministic Alignment & Delta Isolation (Classical CV)**
    - OpenCV-headless, scikit-image, scenedetect.
    - Computes histogram matching, exposure normalization, perspective alignment, and spatial difference masks.
@@ -43,7 +43,7 @@ Eyeline operates under a strict **3-Pillar Ceiling**:
   ```bash
   BOBSHELL_API_KEY=$(cat ~/.bob/apikey) BOB_API_KEY=$(cat ~/.bob/apikey) \
   perl -e 'alarm shift; exec @ARGV' 600 \
-  bob run --workspace <path-to-eyeline> --trust \
+  bob run --workspace <path-to-drishyam> --trust \
     --mode continuity-supervisor --disable-mcp --disable-subagents \
     --max-turns <N> --max-cost <M> --format json --log-level error \
     "<task_spec>" < /dev/null > <task_name>.json 2>&1

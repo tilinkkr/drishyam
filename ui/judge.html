@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Eyeline — Judge Index & Verification Receipt</title>
+  <title>Drishyam — Judge Index & Verification Receipt</title>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 30 30%22><circle cx=%2215%22 cy=%2215%22 r=%2214%22 stroke=%22%23f59e0b%22 stroke-width=%222%22 fill=%22none%22/><circle cx=%2215%22 cy=%2215%22 r=%223.5%22 fill=%22%23f59e0b%22/></svg>" />
   <link rel="stylesheet" href="style.css?v=2.0" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -438,7 +438,7 @@
         <line x1="25" y1="15" x2="29" y2="15" stroke="#f59e0b" stroke-width="1.2" stroke-linecap="round"/>
       </svg>
       <div>
-        <div class="brand-name">Eyeline</div>
+        <div class="brand-name">Drishyam</div>
         <div class="brand-tagline">Continuity Intelligence · Judge Index</div>
       </div>
     </div>
@@ -458,7 +458,7 @@
     </div>
     <h1 class="hero-title">Catch continuity breaks before the set is struck.</h1>
     <p class="hero-subtitle">
-      Eyeline catches physical continuity breaks while the set is still standing, so a break costs one more take instead of a pickup day — $18,000–$30,000 in crew labour alone for a lean 25–35 person crew (needacrew, 2026), up to ~$500,000 for a studio day (Careers in Film). Eyeline moves verification into the <strong>2-minute window between takes, while the set is still standing</strong>.
+      Drishyam catches physical continuity breaks while the set is still standing, so a break costs one more take instead of a pickup day — $18,000–$30,000 in crew labour alone for a lean 25–35 person crew (needacrew, 2026), up to ~$500,000 for a studio day (Careers in Film). Drishyam moves verification into the <strong>2-minute window between takes, while the set is still standing</strong>.
     </p>
   </header>
 
@@ -469,7 +469,7 @@
       <span class="section-tag">Zero Upload · Zero Credentials · Instant Presets</span>
     </div>
     <div class="honest-warning" style="margin-top:0; margin-bottom:18px; border-left-color:var(--accent-blue); background:rgba(59, 130, 246, 0.06); color:var(--text-secondary);">
-      <strong>Methodological Distinction:</strong> The 30-second interactive presets below demonstrate Eyeline's on-set UI and adjudication workflow using photorealistic 35mm film stills. The quantitative benchmark scorecard in <em>The Receipt</em> section below was empirically measured across 32 controlled pairs rendered with synthetic geometric perturbations.
+      <strong>Methodological Distinction:</strong> The 30-second interactive presets below demonstrate Drishyam's on-set UI and adjudication workflow using photorealistic 35mm film stills. The quantitative benchmark scorecard in <em>The Receipt</em> section below was empirically measured across 32 controlled pairs rendered with synthetic geometric perturbations.
     </div>
     <p style="color:var(--text-secondary); margin-bottom:18px; font-size:13px;">
       Click any of the presets below to run the live comparison, render normalized bounding boxes, and inspect the issued continuity certificate:
@@ -619,7 +619,7 @@
 
     <div class="code-block">
 <span class="code-comment"># 1. Go into the project folder</span>
-cd eyeline
+cd drishyam
 
 <span class="code-comment"># 2. Run ground-truth schema & 32-pair dataset validation (0 credentials required)</span>
 python3 -m bench.loader
@@ -638,7 +638,7 @@ python3 -m http.server 8080 -d ui/
     </div>
     <ul style="color:var(--text-secondary); font-size:13px; line-height:1.7; padding-left:18px;">
       <li><strong>Planar Homography Boundaries</strong>: Classical CV spatial alignment relies on feature matching (SIFT/ORB) and RANSAC homography. Rapid 360-degree rotational whip pans violate the planar assumption and automatically defer to bounding box center-tracking.</li>
-      <li><strong>Gemini Free Tier Quotas</strong>: Vertex AI / Gemini API rate limits on free-tier keys require adaptive exponential backoff; Eyeline throttles parallel take comparisons to 5 requests/minute.</li>
+      <li><strong>Gemini Free Tier Quotas</strong>: Vertex AI / Gemini API rate limits on free-tier keys require adaptive exponential backoff; Drishyam throttles parallel take comparisons to 5 requests/minute.</li>
       <li><strong>Veo Cutaway Watermarking</strong>: All generative B-roll pickups synthesized via Google Cloud Veo are strictly watermarked with visible burned-in text and C2PA metadata (`SYNTHETIC CONTINUITY INSERT`) to prevent accidental confusion with production A-roll.</li>
       <li><strong>Sole AI Vendor Compliance</strong>: Absolutely zero non-Google AI models (YOLO, GroundingDINO, SAM) are permitted or used. All spatial candidate masking is 100% deterministic classical CV.</li>
     </ul>

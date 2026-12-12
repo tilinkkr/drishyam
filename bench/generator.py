@@ -1,5 +1,5 @@
 """
-bench/generator.py — Screening-Grade Benchmark Media Generator for Eyeline.
+bench/generator.py — Screening-Grade Benchmark Media Generator for Drishyam.
 
 Synthesizes deterministic video take pairs representing geometric perturbations
 on synthetic 2D scenes for the 32 benchmark pairs defined in bench/truth.json

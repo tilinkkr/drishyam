@@ -1,5 +1,5 @@
 """
-bench/run_adjudication.py — Pillar-2 Benchmark Evaluation Runner for Eyeline.
+bench/run_adjudication.py — Pillar-2 Benchmark Evaluation Runner for Drishyam.
 
 Takes Pillar-1 CV predictions and adjudicates each detected pair with Gemini
 multimodal inference to filter out intentional cinematic variations (camera
@@ -27,7 +27,7 @@ from pathlib import Path
 from typing import Any, Dict, List, Optional
 
 # Ensure the project root is on sys.path when run as a script so that
-# both `bench.*` and `src.eyeline.*` resolve correctly.
+# both `bench.*` and `src.drishyam.*` resolve correctly.
 _project_root = Path(__file__).resolve().parent.parent
 if str(_project_root) not in sys.path:
     sys.path.insert(0, str(_project_root))
@@ -38,7 +38,7 @@ from bench.scorer import (  # noqa: E402
     format_table,
     score_predictions,
 )
-from eyeline.adjudicator import ContinuityAdjudication, adjudicate_pair_delta  # noqa: E402
+from drishyam.adjudicator import ContinuityAdjudication, adjudicate_pair_delta  # noqa: E402
 
 
 # ---------------------------------------------------------------------------
@@ -50,7 +50,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="run_adjudication",
         description=(
-            "Eyeline Pillar-2 Benchmark Evaluation Runner — "
+            "Drishyam Pillar-2 Benchmark Evaluation Runner — "
             "adjudicates Pillar-1 CV detections with Gemini multimodal inference."
         ),
         formatter_class=argparse.ArgumentDefaultsHelpFormatter,
@@ -191,7 +191,7 @@ def _print_comparison(
     lines = [
         "",
         "=" * 80,
-        "  EYELINE PILLAR-1 vs PILLAR-1+2 COMPARISON",
+        "  DRISHYAM PILLAR-1 vs PILLAR-1+2 COMPARISON",
         "=" * 80,
         f"  {'Metric':<40}  {'Pillar-1 CV':>12}  {'P1+P2 Gemini':>12}",
         "-" * 80,
@@ -309,7 +309,7 @@ def main(argv: Optional[List[str]] = None) -> int:
     # ---- Build provenanced envelope ---------------------------------------
     payload: Dict[str, Any] = {
         "detector_provenance": {
-            "detector": "src.eyeline.adjudicator:adjudicate_pair_delta",
+            "detector": "src.drishyam.adjudicator:adjudicate_pair_delta",
             "model": args.model,
             "run_timestamp": datetime.datetime.now(datetime.timezone.utc).isoformat(),
             "pipeline_stage": "Pillar-1 CV + Pillar-2 Gemini Multimodal Adjudication",

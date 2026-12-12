@@ -1,4 +1,4 @@
-"""Eyeline — Pillar 1: Deterministic Alignment & Candidate Region Generator.
+"""Drishyam — Pillar 1: Deterministic Alignment & Candidate Region Generator.
 
 Classical CV pipeline (opencv-python-headless, scikit-image, numpy only).
 
@@ -240,7 +240,7 @@ def extract_candidate_bounding_boxes(
     """Extract normalized bounding boxes from *diff_mask* contours.
 
     Boxes are expressed in [ymin, xmin, ymax, xmax] normalized to [0.0, 1.0]
-    per the Eyeline coordinate convention (top-left = (0.0, 0.0)).
+    per the Drishyam coordinate convention (top-left = (0.0, 0.0)).
 
     Contour areas outside [min_area_ratio, max_area_ratio] × total frame area
     are discarded. Nearby boxes are unified.
@@ -385,7 +385,7 @@ if __name__ == "__main__":
     import tempfile, os, json
 
     print("=" * 60)
-    print("Eyeline vision.py — Pillar-1 self-test")
+    print("Drishyam vision.py — Pillar-1 self-test")
     print("Synthetic prop-shift: small rectangle moved in lower-right quadrant")
     print("=" * 60)
 

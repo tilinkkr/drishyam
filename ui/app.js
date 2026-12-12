@@ -1,5 +1,5 @@
 /**
- * Eyeline — On-Set Continuity Review Station
+ * Drishyam — On-Set Continuity Review Station
  * app.js  ·  Zero-dependency client logic
  */
 
@@ -106,7 +106,7 @@ async function loadFixture() {
 
   if (!data) {
     // Graceful degradation: synthesize a minimal fixture so the UI still functions
-    console.warn('[Eyeline] Could not load fixture from any path. Using synthetic placeholder.');
+    console.warn('[Drishyam] Could not load fixture from any path. Using synthetic placeholder.');
     data = buildSyntheticFixture();
   }
 
@@ -864,7 +864,7 @@ async function init() {
   // Start RAF loop
   rafId = requestAnimationFrame(animationLoop);
 
-  console.info('[Eyeline] Initialized with', truth?.pairs?.length ?? 0, 'benchmark pairs.');
+  console.info('[Drishyam] Initialized with', truth?.pairs?.length ?? 0, 'benchmark pairs.');
 }
 
 init();

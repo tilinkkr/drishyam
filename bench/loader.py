@@ -1,5 +1,5 @@
 """
-bench/loader.py — Ground-truth schema & benchmark loader for Eyeline.
+bench/loader.py — Ground-truth schema & benchmark loader for Drishyam.
 
 Pydantic v2 models that validate bench/truth.json at import time.
 All bounding boxes use normalized [ymin, xmin, ymax, xmax] floats in [0.0, 1.0].

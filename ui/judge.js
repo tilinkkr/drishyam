@@ -1,5 +1,5 @@
 /**
- * Eyeline Judge Index — Interactive 30-Second Path Runner
+ * Drishyam Judge Index — Interactive 30-Second Path Runner
  * Provides instant execution of bundled seed presets without upload or credentials.
  */
 
@@ -136,7 +136,7 @@ const PRESETS = {
     pillText: "GENERATED: VEO 3.1",
     confidence: "100% Watermarked",
     bbox: null,
-    desc: "Production set was struck after wrap; discovered unscripted prop discrepancy on the timeline. Eyeline invoked Google Cloud Veo 3.1 to synthesize a 4.0-second macro B-roll insert shot, stamped with the SYNTHETIC CONTINUITY INSERT disclosure watermark, allowing editorial to bridge the cut without an expensive reshoot.",
+    desc: "Production set was struck after wrap; discovered unscripted prop discrepancy on the timeline. Drishyam invoked Google Cloud Veo 3.1 to synthesize a 4.0-second macro B-roll insert shot, stamped with the SYNTHETIC CONTINUITY INSERT disclosure watermark, allowing editorial to bridge the cut without an expensive reshoot.",
     latency: "2.10s (Veo 3.1 Synthesis)",
     remediation: "Editorial Cutaway Bridge (Approved)",
     refLabel: "Defect Take (Diner - Set Struck)",

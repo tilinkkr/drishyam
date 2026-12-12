@@ -1,7 +1,7 @@
 # Continuity Standards & Engineering Rules
 
 ## 1. Hackathon Rule 7.B Compliance
-- Eyeline is restricted to **Google Cloud Gemini on Vertex AI** for all generative and perceptual multimodal inference.
+- Drishyam is restricted to **Google Cloud Gemini on Vertex AI** for all generative and perceptual multimodal inference.
 - **NEVER** import or introduce external pre-trained object detectors or segmentation models (e.g. YOLO, Ultralytics, SAM, GroundingDINO, Detectron). Doing so violates Rule 7.B and Apache-2.0.
 - All spatial delta preprocessing must use classical computer vision algorithms (`opencv-python-headless`, `scikit-image`, `scenedetect`, `imagehash`).
 

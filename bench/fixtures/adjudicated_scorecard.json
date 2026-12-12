@@ -41,7 +41,7 @@
   ],
   "headline_statement": "Detected 15 of 16 seeded continuity breaks (6 localized), with 3 false alarm(s) across 16 control pairs containing legitimate variation (FPR = 18.8%). Tripped controls: `pair_017` (control_camera_angle), `pair_022` (control_camera_angle), `pair_023` (control_focal_length).",
   "detector_provenance": {
-    "detector": "src.eyeline.adjudicator:adjudicate_pair_delta",
+    "detector": "src.drishyam.adjudicator:adjudicate_pair_delta",
     "model": "gemini-3.8-flash",
     "run_timestamp": "2026-09-08T10:08:31.428044+00:00",
     "pipeline_stage": "Pillar-1 CV + Pillar-2 Gemini Multimodal Adjudication",

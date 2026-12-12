@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "description": "Eyeline ground-truth benchmark dataset — 32 pairs across 4 scene templates (16 defect + 16 control).",
+  "description": "Drishyam ground-truth benchmark dataset — 32 pairs across 4 scene templates (16 defect + 16 control).",
   "pairs": [
     {
       "pair_id": "pair_001",

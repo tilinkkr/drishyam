@@ -1,4 +1,4 @@
-"""Eyeline Continuity Telemetry & Inspection MCP Server.
+"""Drishyam Continuity Telemetry & Inspection MCP Server.
 
 Exposes on-set continuity analysis and verification tools via Model Context Protocol (MCP).
 Used by Google ADK agents and external inspectors.
@@ -10,7 +10,7 @@ import os
 from mcp.server.fastmcp import FastMCP
 
 # Instantiate FastMCP server
-mcp = FastMCP("eyeline-inspector")
+mcp = FastMCP("drishyam-inspector")
 
 
 @mcp.tool()

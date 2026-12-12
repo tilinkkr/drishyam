@@ -1,6 +1,6 @@
-# Eyeline Architecture Specification
+# Drishyam Architecture Specification
 
-Eyeline is an autonomous on-set continuity copilot for film script supervisors. It operates at the intersection of three foundational technologies:
+Drishyam is an autonomous on-set continuity copilot for film script supervisors. It operates at the intersection of three foundational technologies:
 1. **IBM Bob**: Agentic development environment, custom modes, skills, rules, and MCP-integrated tooling.
 2. **Google ADK (Agent Development Kit)**: Code-first multi-tool agent framework executing multimodal continuity adjudication.
 3. **Google Cloud Agent Builder**: Enterprise reasoning engine runtime and managed OpenAPI deployment target on Vertex AI.
@@ -48,7 +48,7 @@ Eyeline is an autonomous on-set continuity copilot for film script supervisors. 
 
 ## 2. IBM Bob Depth: Modes, Skills, Rules & MCP
 
-Eyeline leverages IBM Bob not merely as a CLI generator, but as a fully customized, project-specific agent development platform:
+Drishyam leverages IBM Bob not merely as a CLI generator, but as a fully customized, project-specific agent development platform:
 
 ### A. Custom Mode (`.bob/custom_modes.yaml`)
 - **Mode Slug**: `continuity-supervisor`
@@ -68,8 +68,8 @@ Eyeline leverages IBM Bob not merely as a CLI generator, but as a fully customiz
 - `.bob/rules-continuity-supervisor/workflow.md`: Mode-specific adjudication decision trees.
 
 ### D. Model Context Protocol (MCP) Server (`.bob/mcp.json`)
-- **Server Name**: `eyeline-inspector`
-- **Implementation**: [`src/eyeline/mcp_server.py`](../src/eyeline/mcp_server.py) (FastMCP).
+- **Server Name**: `drishyam-inspector`
+- **Implementation**: [`src/drishyam/mcp_server.py`](../src/drishyam/mcp_server.py) (FastMCP).
 - **Tools**:
   - `get_take_telemetry`: Extract clip dimensions, FPS, SMPTE timecodes.
   - `inspect_discrepancies`: Query incident logs and verification stats.
@@ -80,7 +80,7 @@ Eyeline leverages IBM Bob not merely as a CLI generator, but as a fully customiz
 ## 3. Google ADK & Google Cloud Agent Builder Integration
 
 ### A. Google ADK (Code-First)
-Implemented in [`src/eyeline/agent.py`](../src/eyeline/agent.py):
+Implemented in [`src/drishyam/agent.py`](../src/drishyam/agent.py):
 - Instantiates `google.adk.agents.Agent` with `Gemini(model="gemini-3.8-flash")`.
 - Registers native Python tools:
   - `cv_spatial_diff`: Deterministic alignment and candidate mask generation.
@@ -89,7 +89,7 @@ Implemented in [`src/eyeline/agent.py`](../src/eyeline/agent.py):
   - `generate_veo_pickup`: Synthetic pickup generation via Google Cloud Veo.
 
 ### B. Google Cloud Agent Builder (Managed Reasoning Engine)
-Exported in [`src/eyeline/agent_builder_spec.json`](src/eyeline/agent_builder_spec.json):
+Exported in [`src/drishyam/agent_builder_spec.json`](src/drishyam/agent_builder_spec.json):
 - Targets Vertex AI Agent Builder Reasoning Engine runtime (`google-adk-python3.10`).
 - Declares OpenAPI parameter specifications for all tools.
 - Embeds explicit Rule 7.B compliance metadata verifying exclusive use of Google Cloud Vertex AI models.
@@ -98,7 +98,7 @@ Exported in [`src/eyeline/agent_builder_spec.json`](src/eyeline/agent_builder_sp
 
 ## 4. Rule 7.B Compliance Audit
 
-| Requirement | Eyeline Architecture | Status |
+| Requirement | Drishyam Architecture | Status |
 |---|---|---|
 | **Permitted AI Models** | Google Cloud Gemini 3.8-Flash & Google Cloud Veo on Vertex AI | **COMPLIANT** |
 | **Prohibited Models** | No YOLO, SAM, GroundingDINO, MobileNet, or non-Google AI models | **COMPLIANT** |

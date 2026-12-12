@@ -1,4 +1,4 @@
-"""Eyeline — Pillar 3: Google Cloud Veo Generative Cutaway Pickup Pipeline.
+"""Drishyam — Pillar 3: Google Cloud Veo Generative Cutaway Pickup Pipeline.
 
 Generates 4-8 second contextual B-roll insert shots via the Google Veo 3.1 API
 (google-genai SDK) and burns a mandatory SYNTHETIC CONTINUITY INSERT watermark
@@ -268,7 +268,7 @@ def generate_veo_insert(
 
 def _build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        prog="python3 -m eyeline.veo",
+        prog="python3 -m drishyam.veo",
         description=(
             "Pillar 3 — Veo 3.1 Generative Cutaway Pickup Pipeline.\n\n"
             "Generates a contextual B-roll insert shot via Google Cloud Veo 3.1,\n"
@@ -281,7 +281,7 @@ def _build_parser() -> argparse.ArgumentParser:
             "  GEMINI_API_KEY   API key for Google AI Studio / Vertex AI\n"
             "  GOOGLE_API_KEY   Alias accepted if GEMINI_API_KEY is absent\n\n"
             "Examples:\n"
-            "  python3 -m eyeline.veo \\\n"
+            "  python3 -m drishyam.veo \\\n"
             "    --prompt 'Extreme close-up of a coffee mug on a diner counter, steady shot' \\\n"
             "    --duration 4 --output ui/assets/veo_pickup.mp4\n"
         ),

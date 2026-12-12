@@ -1,12 +1,12 @@
-# Eyeline
+# Drishyam
 
-Eyeline compares two takes of the same film shot and points out anything that changed between them, like a cup that moved, a light that went dim, or a prop that disappeared. Catching these mistakes on set means one more take instead of an expensive reshoot later.
+Drishyam compares two takes of the same film shot and points out anything that changed between them, like a cup that moved, a light that went dim, or a prop that disappeared. Catching these mistakes on set means one more take instead of an expensive reshoot later.
 
 ## How it works
 
-1. **Find changes.** Eyeline lines up the two video frames and highlights the parts that are different.
+1. **Find changes.** Drishyam lines up the two video frames and highlights the parts that are different.
 2. **Check the changes.** An AI model (Google Gemini) looks at each change and decides whether it's a real mistake or just an intended camera or lighting change.
-3. **Fix missed shots (optional).** If a mistake is found after the set is gone, Eyeline can create a short close-up clip (Google Veo) to cover it. These clips are clearly marked as synthetic.
+3. **Fix missed shots (optional).** If a mistake is found after the set is gone, Drishyam can create a short close-up clip (Google Veo) to cover it. These clips are clearly marked as synthetic.
 
 ## What you need
 
@@ -17,7 +17,7 @@ Eyeline compares two takes of the same film shot and points out anything that ch
 
 ```bash
 # 1. Go into the project folder
-cd eyeline
+cd drishyam
 
 # 2. Install the packages
 pip install -r requirements.txt
@@ -47,8 +47,8 @@ python -m pytest
 ## Run with Docker
 
 ```bash
-docker build -t eyeline .
-docker run -p 8080:8080 eyeline
+docker build -t drishyam .
+docker run -p 8080:8080 drishyam
 ```
 
 Then open http://localhost:8080/.
@@ -57,8 +57,8 @@ Then open http://localhost:8080/.
 
 | Folder | What's inside |
 |---|---|
-| `src/eyeline/` | The main code: change detection, AI checking, and clip generation |
-| `bench/` | Sample videos and scripts that measure how well Eyeline works |
+| `src/drishyam/` | The main code: change detection, AI checking, and clip generation |
+| `bench/` | Sample videos and scripts that measure how well Drishyam works |
 | `ui/` | The web app |
 | `tests/` | Automated tests |
 | `deploy/` | Files for putting the app online |

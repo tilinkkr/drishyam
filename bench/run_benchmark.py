@@ -1,7 +1,7 @@
 """
-bench/run_benchmark.py — Pillar-1 Benchmark Evaluation Runner for Eyeline.
+bench/run_benchmark.py — Pillar-1 Benchmark Evaluation Runner for Drishyam.
 
-Wires the classical CV detector (src/eyeline/vision.py::inspect_take_pair)
+Wires the classical CV detector (src/drishyam/vision.py::inspect_take_pair)
 to the ground-truth benchmark suite (bench/loader.py::load_benchmark_dataset)
 and scoring harness (bench/scorer.py::score_predictions).
 
@@ -20,14 +20,14 @@ from pathlib import Path
 from typing import Any, Dict, List
 
 # Ensure the project root is on sys.path when run as a script so that
-# both `bench.*` and `src.eyeline.*` resolve correctly.
+# both `bench.*` and `src.drishyam.*` resolve correctly.
 _project_root = Path(__file__).resolve().parent.parent
 if str(_project_root) not in sys.path:
     sys.path.insert(0, str(_project_root))
 
 from bench.loader import GroundTruthDataset, load_benchmark_dataset  # noqa: E402
 from bench.scorer import BenchmarkScorecard, format_table, score_predictions  # noqa: E402
-from eyeline.vision import inspect_take_pair  # noqa: E402
+from drishyam.vision import inspect_take_pair  # noqa: E402
 
 
 # ---------------------------------------------------------------------------
@@ -38,7 +38,7 @@ from eyeline.vision import inspect_take_pair  # noqa: E402
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="run_benchmark",
-        description="Eyeline Pillar-1 Benchmark Evaluation Runner",
+        description="Drishyam Pillar-1 Benchmark Evaluation Runner",
         formatter_class=argparse.ArgumentDefaultsHelpFormatter,
     )
     parser.add_argument(
@@ -172,7 +172,7 @@ def print_markdown_scorecard(scorecard: BenchmarkScorecard) -> None:
 
     lines = [
         "",
-        "## Eyeline Pillar-1 Benchmark Results",
+        "## Drishyam Pillar-1 Benchmark Results",
         "",
         f"> {sc.headline_statement}",
         "",
@@ -238,7 +238,7 @@ def main(argv: list[str] | None = None) -> int:
     # ---- Wrap predictions in provenanced envelope --------------------------
     provenanced_payload: Dict[str, Any] = {
         "detector_provenance": {
-            "detector": "src.eyeline.vision:inspect_take_pair",
+            "detector": "src.drishyam.vision:inspect_take_pair",
             "run_timestamp": datetime.datetime.now(datetime.timezone.utc).isoformat(),
             "pipeline_stage": "Pillar-1 Classical CV Delta Isolation",
             "media_format": "H.264 MP4 (CRF 18)",

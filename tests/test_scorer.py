@@ -1,5 +1,5 @@
 """
-tests/test_scorer.py — Unit tests for Eyeline's empirical benchmark scorer.
+tests/test_scorer.py — Unit tests for Drishyam's empirical benchmark scorer.
 """
 
 from __future__ import annotations
@@ -203,7 +203,7 @@ def test_cli_execution():
         text=True,
     )
     assert result.returncode == 0
-    assert "EYELINE EMPIRICAL CONTINUITY BENCHMARK SCORECARD" in result.stdout
+    assert "DRISHYAM EMPIRICAL CONTINUITY BENCHMARK SCORECARD" in result.stdout
     assert "CANONICAL VERIFICATION STATEMENT" in result.stdout
 
 

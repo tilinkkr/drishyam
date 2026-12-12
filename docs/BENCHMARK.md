@@ -1,4 +1,4 @@
-# Eyeline Benchmark: Continuity Evaluation Protocol
+# Drishyam Benchmark: Continuity Evaluation Protocol
 
 ---
 
@@ -6,7 +6,7 @@
 
 A continuity detector evaluated solely against a positive test set can score 100% trivially by flagging every frame as an error. On a live production set, an over-sensitive tool that halts shooting with false alarms will be immediately silenced by the crew.
 
-To produce a defensible and assessable evaluation, the Eyeline benchmark balances two testing cohorts:
+To produce a defensible and assessable evaluation, the Drishyam benchmark balances two testing cohorts:
 
 | Cohort | Contents | Target System Behavior |
 |---|---|---|
@@ -82,7 +82,7 @@ Let:
 
 ## 5. Dataset Generation & Footage Provenance
 
-To decouple empirical measurement from external cloud quota dependencies while preserving film aesthetic validation, Eyeline uses a two-tier evaluation strategy:
+To decouple empirical measurement from external cloud quota dependencies while preserving film aesthetic validation, Drishyam uses a two-tier evaluation strategy:
 
 ### Tier 1: Quantitative Benchmark Suite (HyperFrames)
 - **Role**: Systematic numerical measurement of detection recall, false passes, and control false-alarm rates across all 7 defect classes.

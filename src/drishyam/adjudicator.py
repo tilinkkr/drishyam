@@ -1,4 +1,4 @@
-"""Eyeline — Pillar 2: Multimodal Continuity Adjudication via Gemini.
+"""Drishyam — Pillar 2: Multimodal Continuity Adjudication via Gemini.
 
 Takes candidate regions flagged by Pillar-1 classical CV and asks Gemini 3.8
 Flash to distinguish intentional cinematic variations (camera angle, focal

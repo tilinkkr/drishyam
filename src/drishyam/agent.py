@@ -1,4 +1,4 @@
-"""Eyeline Continuity Agent orchestrated via Google ADK (Agent Development Kit).
+"""Drishyam Continuity Agent orchestrated via Google ADK (Agent Development Kit).
 
 Provides explicit integration with Google ADK (google.adk.agents.Agent) and
 Google Cloud Agent Builder (Vertex AI Agent Builder reasoning engines and OpenAPI tools).
@@ -87,7 +87,7 @@ def generate_veo_pickup(
     duration_sec: int = 4,
 ) -> Dict[str, Any]:
     """Google Cloud Veo generative cutaway tool: synthesizes a B-roll pickup shot via Pillar 3."""
-    from eyeline.veo import generate_veo_insert  # local import avoids circular deps
+    from drishyam.veo import generate_veo_insert  # local import avoids circular deps
 
     # Build a descriptive cinematic prompt from ADK tool parameters
     prompt = (
@@ -142,9 +142,9 @@ def build_continuity_agent(
     instruction: Optional[str] = None,
     tools: Optional[List[Any]] = None,
 ) -> Any:
-    """Instantiate the Eyeline ContinuityAgent using Google ADK."""
+    """Instantiate the Drishyam ContinuityAgent using Google ADK."""
     default_instruction = (
-        "You are Eyeline's on-set continuity supervisor agent. "
+        "You are Drishyam's on-set continuity supervisor agent. "
         "Your role is to inspect candidate frame regions between reference setups "
         "and current takes on film productions. "
         "Carefully distinguish intentional variations (lighting, angle, camera movement, "
@@ -156,7 +156,7 @@ def build_continuity_agent(
     if Agent is None:
         # Return fallback configuration dictionary when running in bootstrap env
         return {
-            "name": "eyeline_continuity_agent",
+            "name": "drishyam_continuity_agent",
             "framework": "google-adk",
             "model": model_name,
             "instruction": instruction or default_instruction,
@@ -165,7 +165,7 @@ def build_continuity_agent(
         }
 
     return Agent(
-        name="eyeline_continuity_agent",
+        name="drishyam_continuity_agent",
         description="Autonomous on-set script supervisor copilot for visual continuity verification.",
         model=Gemini(model=model_name),
         instruction=instruction or default_instruction,
@@ -182,12 +182,12 @@ def export_agent_builder_spec() -> Dict[str, Any]:
     """
     return {
         "agentBuilder": {
-            "displayName": "Eyeline Continuity Supervisor",
+            "displayName": "Drishyam Continuity Supervisor",
             "description": "Autonomous on-set film continuity verification copilot built with Google ADK and Vertex AI.",
             "reasoningEngine": {
                 "runtime": "google-adk-python3.10",
                 "model": "projects/{project_id}/locations/{location}/publishers/google/models/gemini-3.8-flash",
-                "entrypoint": "eyeline.agent:build_continuity_agent",
+                "entrypoint": "drishyam.agent:build_continuity_agent",
             },
             "tools": [
                 {

@@ -1,5 +1,5 @@
 """
-bench/sync_state.py — Programmatic STATE.md Scoreboard Injector for Eyeline.
+bench/sync_state.py — Programmatic STATE.md Scoreboard Injector for Drishyam.
 
 Reads a provenanced scorecard JSON produced by bench/run_benchmark.py and
 injects an auto-generated empirical scoreboard section into docs/STATE.md,

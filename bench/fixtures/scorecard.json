@@ -73,7 +73,7 @@
   ],
   "headline_statement": "Detected 15 of 16 seeded continuity breaks (6 localized), with 7 false alarm(s) across 16 control pairs containing legitimate variation (FPR = 43.8%). Tripped controls: `pair_017` (control_camera_angle), `pair_018` (control_lighting), `pair_019` (control_focal_length), `pair_022` (control_camera_angle), `pair_023` (control_focal_length), `pair_026` (control_camera_angle), `pair_031` (control_focal_length).",
   "detector_provenance": {
-    "detector": "src.eyeline.vision:inspect_take_pair",
+    "detector": "src.drishyam.vision:inspect_take_pair",
     "run_timestamp": "2026-09-08T04:13:30.343467+00:00",
     "pipeline_stage": "Pillar-1 Classical CV Delta Isolation",
     "media_format": "H.264 MP4 (CRF 18)",

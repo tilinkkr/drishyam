@@ -1,4 +1,4 @@
-# Eyeline: Production Concept & Architecture
+# Drishyam: Production Concept & Architecture
 
 *Agentic Cinema Hackathon — IBM Partner Track*  
 *Submission Deadline: September 9, 2026 at 14:00 PDT*
@@ -7,23 +7,23 @@
 
 ## Executive Summary
 
-**Eyeline verifies continuity live on film sets while the set is still standing, turning a potential multi-thousand-dollar reshoot into a 30-second retake.**
+**Drishyam verifies continuity live on film sets while the set is still standing, turning a potential multi-thousand-dollar reshoot into a 30-second retake.**
 
 In film and episodic television production, physical continuity across takes and camera angles is traditionally tracked manually by a single script supervisor using polaroids, tablet logs, and raw observation. When continuity errors slip through unnoticed:
 - **Caught on set (set standing)**: Costs minutes and an extra take.
 - **Caught in editorial (set struck)**: Requires expensive reshoots, complex digital post-production fixes, or abandoning the preferred take.
 
-Eyeline operates as an automated continuity copilot that inspects camera takes against reference setups in near real time.
+Drishyam operates as an automated continuity copilot that inspects camera takes against reference setups in near real time.
 
 ---
 
 ## Architecture: The Three-Pillar Ceiling
 
-To preserve product clarity and avoid architectural bloat, Eyeline maintains a hard ceiling of three core capabilities:
+To preserve product clarity and avoid architectural bloat, Drishyam maintains a hard ceiling of three core capabilities:
 
 ```
 +-----------------------------------------------------------------------+
-|                              EYELINE                                  |
+|                              DRISHYAM                                  |
 +-----------------------------------------------------------------------+
 |  1. Live Setup Comparison                                             |
 |     Deterministic frame alignment + candidate region segmentation     |
@@ -67,7 +67,7 @@ High-reliability cinematic workflows require strict boundaries between determini
 ## Integrity & Limitations
 
 - **Footage Provenance & Strategy**: Quantitative benchmark clips are programmatically generated via HyperFrames to establish verifiable annotations and controlled variations without cloud quota bottlenecks. Qualitative film setups are synthesized using Google Cloud Veo on Vertex AI for demonstration. All synthetic media is explicitly declared as synthetic across code, UI, and documentation.
-- **Empirical Transparency**: A continuity detector that flags every minor variance is unusable on set. Eyeline evaluates across negative control setups alongside positive defects, reporting false passes and false-alarm rates.
+- **Empirical Transparency**: A continuity detector that flags every minor variance is unusable on set. Drishyam evaluates across negative control setups alongside positive defects, reporting false passes and false-alarm rates.
 - **Unverified Figures**: No unverified industry cost statistics (e.g., speculative reshoot costs) will be cited in product copy, documentation, or video presentations without primary source verification.
 
 ---

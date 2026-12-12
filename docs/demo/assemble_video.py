@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Assemble the 2-minute Eyeline Demo Walkthrough Video.
+Assemble the 2-minute Drishyam Demo Walkthrough Video.
 Stitches high-resolution UI screenshots, live Veo 3.1 watermarked video clips,
 and synchronized narration audio into a broadcast-ready 1080p 30fps MP4.
 """
@@ -11,7 +11,7 @@ import os
 DEMO_DIR = os.path.dirname(os.path.abspath(__file__))
 REPO_ROOT = os.path.dirname(os.path.dirname(DEMO_DIR))
 AUDIO_DIR = os.path.join(DEMO_DIR, "audio")
-OUTPUT_VIDEO = os.path.join(DEMO_DIR, "eyeline_walkthrough.mp4")
+OUTPUT_VIDEO = os.path.join(DEMO_DIR, "drishyam_walkthrough.mp4")
 
 def get_duration(audio_file):
     cmd = [
@@ -148,7 +148,7 @@ def make_scene3(control_img, receipts_img, audio_path, output_path):
     print(f"Rendered {output_path} (Scene 3, total duration: {total_dur:.2f}s)")
 
 def main():
-    print("=== Assembling Eyeline Demo Walkthrough Video ===")
+    print("=== Assembling Drishyam Demo Walkthrough Video ===")
 
     scene1_mp4 = os.path.join(DEMO_DIR, "scene1.mp4")
     scene2_mp4 = os.path.join(DEMO_DIR, "scene2.mp4")

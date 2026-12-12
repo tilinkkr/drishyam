@@ -1,13 +1,13 @@
 #!/usr/bin/env bash
 # ==============================================================================
-# Eyeline — Google Cloud Run Deployment Script
-# Deploys the zero-credential Eyeline container to Google Cloud Run with
+# Drishyam — Google Cloud Run Deployment Script
+# Deploys the zero-credential Drishyam container to Google Cloud Run with
 # public unauthenticated access so hackathon judges have a zero-install live URL.
 # ==============================================================================
 
 set -e
 
-echo "=== Eyeline Cloud Run Deployment ==="
+echo "=== Drishyam Cloud Run Deployment ==="
 
 # Check gcloud installation
 if ! command -v gcloud &> /dev/null; then
@@ -26,7 +26,7 @@ if [ -z "$PROJECT_ID" ] || [ "$PROJECT_ID" = "(unset)" ]; then
 fi
 
 REGION="us-central1"
-SERVICE_NAME="eyeline"
+SERVICE_NAME="drishyam"
 
 echo "Deploying to Project: $PROJECT_ID | Region: $REGION | Service: $SERVICE_NAME"
 
