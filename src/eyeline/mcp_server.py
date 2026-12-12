@@ -1,7 +1,7 @@
 """Eyeline Continuity Telemetry & Inspection MCP Server.
 
 Exposes on-set continuity analysis and verification tools via Model Context Protocol (MCP).
-Used by IBM Bob, Google ADK agents, and external inspectors.
+Used by Google ADK agents and external inspectors.
 """
 
 from typing import Any, Dict, List, Optional

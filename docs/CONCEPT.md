@@ -72,9 +72,3 @@ High-reliability cinematic workflows require strict boundaries between determini
 
 ---
 
-## IBM Bob Track Provenance
-
-Per IBM Partner Track eligibility rules:
-- Substantive components across the lifecycle are authored and orchestrated using **IBM Bob**.
-- Non-interactive execution transcripts are systematically logged under `.bob-transcripts/` as verifiable provenance.
-- The project documentation and demo video feature dedicated coverage of IBM Bob tooling and development workflows.

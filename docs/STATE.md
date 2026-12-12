@@ -72,26 +72,6 @@ Localisation accuracy is 37.5% (6 / 16 localized at $IoU \ge 0.3$). Pixel-contai
 
 ---
 
-## 3. IBM Bob Spend & Provenance Accounting
-
-**Total Allocated Budget: 50.0 Bobcoins**
-
-| **Task #** | **Subsystem Description** | **Cost Cap** | **Actual Spend** | **Status** | **Provenance Artifact** |
-|---|---|---|---|---|---|
-| **1** | Visual Diff UI Shell & Fixture Player | 3.0 | 1.61 | **Complete** | `.bob-transcripts/task1-ui.json` |
-| **2** | Ground-Truth Schema & Pydantic Loader | 2.0 | 1.56 | **Complete** | `.bob-transcripts/task2-schema.json` |
-| **3** | Classical CV Alignment & Diff Engine | 4.0 | 2.03 | **Complete** | `.bob-transcripts/task3-vision.json` |
-| **4** | Pillar 2 Multimodal Adjudicator & Runner | 3.5 | 2.46 | **Complete** | `.bob-transcripts/task4-adjudicator.json` |
-| **5** | Empirical Evaluation & Scoring Harness | 2.0 | 1.61 | **Complete** | `.bob-transcripts/task5-scorer.json` |
-| **6** | Pillar 3 Veo Generative Cutaway Generator | 4.0 | 2.14 | **Complete** | `.bob-transcripts/task6-veo.json` |
-| **7** | Benchmark Evaluation Runner CLI | 2.5 | 1.55 | **Complete** | `.bob-transcripts/task7-runner.json` |
-| **8** | Anti-Circularity Forcing Functions | 3.0 | 1.88 | **Complete** | `.bob-transcripts/task8-forcing-functions.json` |
-| **TOTAL** | | **24.0** | **14.84** | *35.16 Bobcoins Remaining* | |
-
-All transcripts preserved in `.bob-transcripts/` as verifiable proof of development provenance for the IBM Partner Track.
-
----
-
 ## 4. What's Done
 
 1. **Deterministic Benchmark Media Generation (`bench/generator.py`)**:
@@ -139,23 +119,19 @@ All transcripts preserved in `.bob-transcripts/` as verifiable proof of developm
    - 30-second path with live presets (Defect, Control Pass, Resample, Veo Generative Pickup).
    - Provenance pills and verified AI model identifiers (`gemini-3.8-flash`, `veo-3.1-generate-preview`).
    - Empirical Receipt Table and Honest Limitations disclosure.
-   - One-click link to 2-minute demo walkthrough video.
 11. **Production Containerization & Cloud Run (`Dockerfile`, `deploy/`)**:
    - Production `Dockerfile` on `nginx:alpine` with dynamic `$PORT` envsubst, byte-range streaming for HTML5 video seeking, and minimal `.dockerignore`.
    - Verified local build and run (`eyeline:latest`, 39MB).
    - Turnkey Cloud Run deployment script `deploy/deploy_cloud_run.sh`.
-12. **2-Minute Demo Video Walkthrough (`https://youtu.be/T6W_apEthdA`)**:
+12. **2-Minute Demo Video Walkthrough**:
    - 103-second broadcast-ready 1080p 30fps H.264 video with AAC voiceover narration and custom 16:9 thumbnail.
    - Stitches live UI screenshots, dual video player scrubbing, 30-second judge presets, empirical receipt tables, and real Veo 3.1 watermarked MP4 playback.
-   - Publicly uploaded to YouTube: [https://youtu.be/T6W_apEthdA](https://youtu.be/T6W_apEthdA).
    - Also bundled and playable directly inside the web UI at `ui/assets/eyeline_walkthrough.mp4`.
 13. **Fresh-Clone Rehearsal Verified**:
    - Executed clean clone in `/tmp/eyeline-rehearsal`.
    - Verified `python3 -m bench.loader` and `python3 -m bench.run_benchmark` pass with zero errors, zero missing files, and 100% functionality without any credentials.
 15. **Live Google Cloud Run Deployment & Browser MCP Verification**:
-   - Deployed live service to Google Cloud Run in `us-central1`:
-     - **On-Set Review Station**: `https://eyeline-akewulk3vq-uc.a.run.app/`
-     - **Judge Portal**: `https://eyeline-akewulk3vq-uc.a.run.app/judge.html`
+   - Deployed live service to Google Cloud Run in `us-central1`.
    - Verified via Chrome DevTools MCP from clean browser profile:
      - All 4 judge presets executed with zero errors and zero warnings in console.
      - Pair switching validated across 32 benchmark pairs with real H.264 MP4 HTTP 206 byte-range streaming.
@@ -169,21 +145,4 @@ All transcripts preserved in `.bob-transcripts/` as verifiable proof of developm
    - Added SVG data-URI favicons eliminating browser 404s.
    - Restored canonical 202-line Apache-2.0 LICENSE including APPENDIX section; GitHub license detector actively recognizes `Apache-2.0`.
    - Redeployed live container to Cloud Run serving 100% of traffic. Verified via Chrome DevTools MCP: zero console errors, zero 404s, full photorealistic asset loading, and updated pickup cost citations.
-17. **IBM Bob Provenance Pack & Index (`eyeline-bob-provenance.zip`)**:
-   - Assembled and verified self-contained provenance archive for IBM Partner Track judges.
-   - Includes single-table `INDEX.md`, all 8 raw JSON execution transcripts (`.bob-transcripts/`), custom domain configuration (`custom_modes.yaml`, 706B `continuity-supervisor` mode), and both empirical scorecards (`scorecard.json` and `adjudicated_scorecard.json` demonstrating the 43.8% → 18.8% FPR ablation).
-   - Bundled as `eyeline-bob-provenance.zip` (15 KB) and mirrored at `docs/BOB-PROVENANCE.md`.
 
----
-
-## 5. Submission Status & Final Links
-
-🎉 **OFFICIALLY SUBMITTED TO DEVPOST (AGENTIC CINEMA HACKATHON — IBM PARTNER TRACK)**
-
-- **Devpost Project Page**: [https://devpost.com/software/eyeline-autonomous-on-set-continuity-copilot](https://devpost.com/software/eyeline-autonomous-on-set-continuity-copilot)
-- **YouTube Walkthrough (1080p)**: [https://youtu.be/T6W_apEthdA](https://youtu.be/T6W_apEthdA)
-- **Live Google Cloud Run Review Station**: [https://eyeline-akewulk3vq-uc.a.run.app/](https://eyeline-akewulk3vq-uc.a.run.app/)
-- **Live Judge Portal (30-Second Path)**: [https://eyeline-akewulk3vq-uc.a.run.app/judge.html](https://eyeline-akewulk3vq-uc.a.run.app/judge.html)
-- **GitHub Repository**: [https://github.com/helenkwok/eyeline](https://github.com/helenkwok/eyeline)
-- **IBM Bob Provenance Pack**: [`eyeline-bob-provenance.zip`](../eyeline-bob-provenance.zip) / [`docs/BOB-PROVENANCE.md`](BOB-PROVENANCE.md)
-- **License**: Apache-2.0 (Canonical 202 lines, active badge detected on GitHub)

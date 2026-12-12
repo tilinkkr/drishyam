@@ -1,6 +1,3 @@
-"""Eyeline: Autonomous Continuity Copilot for Live Film Sets.
-
-Built for the Agentic Cinema Hackathon using IBM Bob, Google ADK, and Vertex AI.
-"""
+"""Eyeline: Autonomous Continuity Copilot for Live Film Sets."""
 
 __version__ = "0.1.0"

@@ -25,7 +25,6 @@ Eyeline operates under a strict **3-Pillar Ceiling**:
 - **Rule 7.B Compliance**: The ONLY permitted AI generative and inference models are **Google Cloud Gemini & Google Cloud Veo on Vertex AI**.
   - **PROHIBITED**: Off-the-shelf third-party object detection/segmentation neural networks (YOLO / Ultralytics, SAM, GroundingDINO, MobileNet). Use of these violates Rule 7.B and Apache-2.0.
   - **PERMITTED**: Classical CV libraries under permissive licenses (`opencv-python-headless` [Apache-2.0], `scikit-image` [BSD-3], `scenedetect` [BSD-3], `imagehash` [BSD-2]).
-- **IBM Track Provenance**: Substantive, modular code components are authored by **IBM Bob**. Transcripts are preserved in `.bob-transcripts/`.
 - **Negative Control Evaluation**:
   - The benchmark suite contains mandatory negative control pairs (identical setups with variations only in camera angle, focal length, lighting grade, or actor expression).
   - Report empirical False-Positive Rate (FPR = FP / C) and catalog tripped controls. Negative controls measure discriminative power and prevent gaming metrics by indiscriminately flagging deltas.
@@ -44,10 +43,10 @@ Eyeline operates under a strict **3-Pillar Ceiling**:
   ```bash
   BOBSHELL_API_KEY=$(cat ~/.bob/apikey) BOB_API_KEY=$(cat ~/.bob/apikey) \
   perl -e 'alarm shift; exec @ARGV' 600 \
-  bob run --workspace /Users/helen/workspace/eyeline --trust \
+  bob run --workspace <path-to-eyeline> --trust \
     --mode continuity-supervisor --disable-mcp --disable-subagents \
     --max-turns <N> --max-cost <M> --format json --log-level error \
-    "<task_spec>" < /dev/null > .bob-transcripts/<task_name>.json 2>&1
+    "<task_spec>" < /dev/null > <task_name>.json 2>&1
   ```
 - **Wall-Clock Timeout Mandate**: Wrap all headless Bob runs in a wall-clock timeout (e.g. `perl -e 'alarm shift; exec @ARGV' 600 bob run ...`) because network stalls can cause Bob to hang indefinitely without CPU or coin expenditure.
 - **Standing Instruction — State Synchronization (`docs/STATE.md`)**:

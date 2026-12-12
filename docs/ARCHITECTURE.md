@@ -69,7 +69,7 @@ Eyeline leverages IBM Bob not merely as a CLI generator, but as a fully customiz
 
 ### D. Model Context Protocol (MCP) Server (`.bob/mcp.json`)
 - **Server Name**: `eyeline-inspector`
-- **Implementation**: [`src/eyeline/mcp_server.py`](file:///Users/helen/workspace/eyeline/src/eyeline/mcp_server.py) (FastMCP).
+- **Implementation**: [`src/eyeline/mcp_server.py`](../src/eyeline/mcp_server.py) (FastMCP).
 - **Tools**:
   - `get_take_telemetry`: Extract clip dimensions, FPS, SMPTE timecodes.
   - `inspect_discrepancies`: Query incident logs and verification stats.
@@ -80,7 +80,7 @@ Eyeline leverages IBM Bob not merely as a CLI generator, but as a fully customiz
 ## 3. Google ADK & Google Cloud Agent Builder Integration
 
 ### A. Google ADK (Code-First)
-Implemented in [`src/eyeline/agent.py`](file:///Users/helen/workspace/eyeline/src/eyeline/agent.py):
+Implemented in [`src/eyeline/agent.py`](../src/eyeline/agent.py):
 - Instantiates `google.adk.agents.Agent` with `Gemini(model="gemini-3.8-flash")`.
 - Registers native Python tools:
   - `cv_spatial_diff`: Deterministic alignment and candidate mask generation.

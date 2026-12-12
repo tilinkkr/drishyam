@@ -8,7 +8,8 @@ and synchronized narration audio into a broadcast-ready 1080p 30fps MP4.
 import subprocess
 import os
 
-DEMO_DIR = "/Users/helen/workspace/eyeline/docs/demo"
+DEMO_DIR = os.path.dirname(os.path.abspath(__file__))
+REPO_ROOT = os.path.dirname(os.path.dirname(DEMO_DIR))
 AUDIO_DIR = os.path.join(DEMO_DIR, "audio")
 OUTPUT_VIDEO = os.path.join(DEMO_DIR, "eyeline_walkthrough.mp4")
 
@@ -180,12 +181,12 @@ def main():
     # Scene 4: Pillar 3 Veo 3.1 Generative Cutaway
     make_veo_scene(
         os.path.join(DEMO_DIR, "06_veo_modal.png"),
-        "/Users/helen/workspace/eyeline/ui/assets/veo_pickup_clock.mp4",
+        os.path.join(REPO_ROOT, "ui", "assets", "veo_pickup_clock.mp4"),
         os.path.join(AUDIO_DIR, "part4.wav"),
         scene4_mp4
     )
 
-    # Scene 5: IBM Bob Provenance & Verifiable Receipts
+    # Scene 5: Verifiable Receipts
     make_slide(
         os.path.join(DEMO_DIR, "04_judge_receipts.png"),
         os.path.join(AUDIO_DIR, "part5.wav"),

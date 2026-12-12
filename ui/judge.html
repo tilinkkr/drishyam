@@ -443,17 +443,14 @@
       </div>
     </div>
     <div class="nav-links">
-      <a href="https://youtu.be/T6W_apEthdA" target="_blank" class="nav-link" style="color:#fff; font-weight:600; border:1px solid rgba(255,255,255,0.2); padding:4px 10px; border-radius:4px; background:rgba(255,255,255,0.06);">▶ 2-Min Demo Video ↗</a>
       <a href="index.html" class="nav-link">← On-Set Review Station</a>
       <a href="judge.html" class="nav-link active">Judge Index</a>
-      <a href="https://github.com/helenkwok/eyeline" target="_blank" class="nav-link">GitHub Repo ↗</a>
     </div>
   </nav>
 
   <!-- ══════════════════ HERO & THE CLAIM ══════════════════ -->
   <header>
     <div class="provenance-pill-row">
-      <span class="prov-pill prov-bob">IBM Bob Authoring</span>
       <span class="prov-pill prov-measured">MEASURED: Classical CV</span>
       <span class="prov-pill prov-adjudicated">ADJUDICATED: Google ADK / Gemini 3.8</span>
       <span class="prov-pill prov-generated">GENERATED: Google Cloud Veo 3.1</span>
@@ -553,7 +550,7 @@
   <section class="section-card">
     <div class="section-header">
       <span class="section-title">The Receipt (Empirical Metrics)</span>
-      <span class="section-tag">Cross-Checked Against bench/truth.json & .bob-transcripts/</span>
+      <span class="section-tag">Cross-Checked Against bench/truth.json</span>
     </div>
 
     <div class="table-responsive">
@@ -601,14 +598,6 @@
             <td class="num-col">2.850 s</td>
             <td>Watermarked 2s B-roll cutaway</td>
           </tr>
-          <tr>
-            <td><strong>Autonomous Authoring</strong></td>
-            <td>IBM Bob (Task Queue & Modes)</td>
-            <td><span class="prov-pill prov-bob">IBM BOB</span></td>
-            <td class="num-col">N/A</td>
-            <td class="num-col">N/A</td>
-            <td>14.84 Bobcoins spent across 8 tasks (.bob-transcripts/)</td>
-          </tr>
         </tbody>
       </table>
     </div>
@@ -629,8 +618,7 @@
     </p>
 
     <div class="code-block">
-<span class="code-comment"># 1. Clone repository</span>
-git clone https://github.com/helenkwok/eyeline.git
+<span class="code-comment"># 1. Go into the project folder</span>
 cd eyeline
 
 <span class="code-comment"># 2. Run ground-truth schema & 32-pair dataset validation (0 credentials required)</span>
@@ -652,7 +640,7 @@ python3 -m http.server 8080 -d ui/
       <li><strong>Planar Homography Boundaries</strong>: Classical CV spatial alignment relies on feature matching (SIFT/ORB) and RANSAC homography. Rapid 360-degree rotational whip pans violate the planar assumption and automatically defer to bounding box center-tracking.</li>
       <li><strong>Gemini Free Tier Quotas</strong>: Vertex AI / Gemini API rate limits on free-tier keys require adaptive exponential backoff; Eyeline throttles parallel take comparisons to 5 requests/minute.</li>
       <li><strong>Veo Cutaway Watermarking</strong>: All generative B-roll pickups synthesized via Google Cloud Veo are strictly watermarked with visible burned-in text and C2PA metadata (`SYNTHETIC CONTINUITY INSERT`) to prevent accidental confusion with production A-roll.</li>
-      <li><strong>Sole AI Vendor Compliance</strong>: In strict accordance with Hackathon Rule 7.B, absolutely zero non-Google AI models (YOLO, GroundingDINO, SAM) are permitted or used. All spatial candidate masking is 100% deterministic classical CV.</li>
+      <li><strong>Sole AI Vendor Compliance</strong>: Absolutely zero non-Google AI models (YOLO, GroundingDINO, SAM) are permitted or used. All spatial candidate masking is 100% deterministic classical CV.</li>
     </ul>
   </section>
 
